@@ -56,7 +56,7 @@ BudgetBoss është buxhet me zarfe në kompjuterin tënd. Kur vijnë para, u jep
 
 **Më shumë se një buxhet.** Buxhetet Personale, të Shtëpisë dhe të Biznesit rrinë krah për krah dhe nuk përzihen. Kliko emrin e buxhetit lart në anë për t'i parë si karta; Ctrl+1 deri Ctrl+9 i hap drejtpërdrejt.
 
-**Botët.** Çdo lloj buxheti ka pamjet e veta, me ngjyra, vizatime, tinguj dhe muzikë (të fikura derisa t'i ndezësh). Personal: Daybook dhe Observatory. Biznes: Executive, Warehouse dhe Skyline. Shtëpi: Homestead dhe Lamplight. Nga 1 dhjetori deri më 10 janar ka edhe tri botë festive (Winter Lights, Year-End Gala, Hearth & Tree), me borë që bie sipas dëshirës; kur mbaron sezoni, buxheti kthehet te bota e mëparshme. Botët kryesore janë Daybook, Observatory dhe Winter Lights (sezonale); të tjerat mbeten te More worlds në Appearance.
+**Botët.** Çdo lloj buxheti ka pamjet e veta, me ngjyra, vizatime, tinguj dhe muzikë (të fikura derisa t'i ndezësh). Personal: Daybook dhe Observatory. Biznes: Executive, Warehouse dhe Skyline. Shtëpi: Homestead dhe Lamplight. Nga 1 dhjetori deri më 10 janar ka edhe tri botë festive (Winter Lights, Year-End Gala, Hearth & Tree), me borë që bie sipas dëshirës; kur mbaron sezoni, buxheti kthehet te bota e mëparshme. Botët kryesore dhe ato festive kanë tri variante ngjyrash te Cilësimet → Pamja → Colour variant, dhe Today është një dhomë e vogël e vizatuar që ndjek orën e vërtetë të ditës. Botët kryesore janë Daybook, Observatory dhe Winter Lights (sezonale); të tjerat mbeten te More worlds në Appearance.
 
 <p align="center">
   <picture>
@@ -65,7 +65,7 @@ BudgetBoss është buxhet me zarfe në kompjuterin tënd. Kur vijnë para, u jep
   </picture>
 </p>
 
-**Shoqëruesit.** Çdo lloj buxheti ka një shoqërues: Ember, dragoi i vogël (Personal), Sterling, shërbyesi prej bronzi (Biznes) dhe Biscuit, jeti prej leshi (Shtëpi). Janë vizatuar si personazhe të rrumbullakët e të qetë dhe animohen live me fizikë të butë (marrin frymë, shkelin syrin, përshëndesin, mendojnë, kërcejnë, festojnë), kthejnë kokën dhe sytë nga kursori, pohojnë kur kalon sipër, numërojnë një monedhë kur shënon një shpenzim dhe kërcejnë kur arrin një qëllim; në një ekran ka gjithmonë vetëm një, dhe te Today yti pluskon mbi një unazë monedhash në një pishinë të vogël, duke lënë valëza kur ndjek kursorin. Të përshëndesin, të ndihmojnë kur një kategori kalon buxhetin, vishen festive në dhjetor dhe të udhëheqin nëpër aplikacion në Guide Mode. Mund t'i bësh më të qetë ose t'i fikësh te Cilësimet → Pamja.
+**Shoqëruesit.** Çdo lloj buxheti ka një shoqërues: Ember, dragoi i vogël (Personal), Sterling, shërbyesi prej bronzi (Biznes) dhe Biscuit, jeti prej leshi (Shtëpi). Janë vizatuar si personazhe të rrumbullakët e të qetë dhe animohen live me fizikë të butë (marrin frymë, shkelin syrin, përshëndesin, mendojnë, kërcejnë, festojnë), kthejnë kokën dhe sytë nga kursori, pohojnë kur kalon sipër, numërojnë një monedhë kur shënon një shpenzim dhe kërcejnë kur arrin një qëllim; në një ekran ka gjithmonë vetëm një, dhe te Today yti pluskon mbi një unazë monedhash në një pishinë të vogël, duke lënë valëza kur ndjek kursorin. Të përshëndesin, të ndihmojnë kur një kategori kalon buxhetin, bëjnë gjëra të vogla në dhomë (Ember lexon librin e llogarive në mëngjes dhe fle natën), vishen festive në dhjetor (Ember si elf, Sterling për Year-End Gala, Biscuit si Santa) dhe të udhëheqin nëpër aplikacion në Guide Mode. Mund t'i bësh më të qetë ose t'i fikësh te Cilësimet → Pamja.
 
 <p align="center">
   <picture>
