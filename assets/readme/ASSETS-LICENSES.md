@@ -1,3 +1,3 @@
-# Images in this folder
+# Fernwick artwork
 
-All images here are original. They are drawn by a script in the BudgetBoss project from the app's own logo, colours and fonts, and the screenshots show demo data only. They are covered by the same terms as BudgetBoss (see LICENSE).
+The logo, characters, interface illustrations and room artwork are original Fernwick assets. All screenshots use isolated sample profiles. Light and dark frames use Fraunces and Hanken Grotesk, distributed under the SIL Open Font License. Images are covered by the [repository license](../../LICENSE).
