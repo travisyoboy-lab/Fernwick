@@ -2,7 +2,7 @@
 
 # Fernwick
 
-<p align="center"><a href="https://github.com/travisyoboy-lab/Fernwick/releases/download/v4.1.0/Fernwick-Install-4.1.0.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-download-dark.png"><img src="assets/readme/button-download-light.png" width="390" alt="Download for Windows"></picture></a> <a href="#discord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-code-dark.png"><img src="assets/readme/button-code-light.png" width="390" alt="Get a demo code"></picture></a></p>
+<p align="center"><a href="https://github.com/travisyoboy-lab/Fernwick/releases/download/v4.1.0/Fernwick-Setup-4.1.0.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-download-dark.png"><img src="assets/readme/button-download-light.png" width="390" alt="Download for Windows"></picture></a> <a href="#discord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-code-dark.png"><img src="assets/readme/button-code-light.png" width="390" alt="Get a demo code"></picture></a></p>
 
 **Windows-first, offline envelope budgeting with companions**
 
@@ -74,7 +74,7 @@ We no longer sell standalone licenses. Free, Plus and Pro are a design preview. 
 
 ## Before you start
 
-**Which file do I open?** Choose `Fernwick-Install` for 64-bit Windows. `Fernwick-Setup` is the fallback. You only need one. Both are unsigned. Compare the file’s SHA-256 with the entry in `SHA256SUMS.txt` before you run it.
+**Which file do I open?** Open `Fernwick-Setup-4.1.0.exe` for 64-bit Windows. The other files are for automatic updates and verification. The installer is unsigned. Compare the file’s SHA-256 with the entry in `SHA256SUMS.txt` before you run it.
 
 **Can I work in silence?** Switch music and ambience off separately in Sound settings. Set your companion to Quiet to stop tips.
 
