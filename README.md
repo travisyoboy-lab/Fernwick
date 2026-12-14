@@ -6,7 +6,7 @@
 
 Payday arrives. Put money into Rent, Groceries and a weekend away. Record a shop purchase and see how much remains in Groceries before your next trip.
 
-> **Demo · Windows 10 and 11, 64-bit only.** Screens show a local preview with sample data. Published releases may differ. Keep a separate backup of anything important.
+> **Demo · Windows 10 and 11, 64-bit only.** Screens show the upcoming Fernwick interface with sample data. Earlier downloads may still say BudgetBoss. Keep a separate backup of anything important.
 
 [Shqip](README.sq.md) · [Changelog and Windows downloads](https://github.com/travisyoboy-lab/Fernwick/releases) · [Security](SECURITY.md)
 

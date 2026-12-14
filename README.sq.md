@@ -6,7 +6,7 @@
 
 Sot more rrogën. Ndaji paratë për qiranë, ushqimet dhe një fundjavë larg shtëpisë. Regjistro një blerje dhe shiko sa të mbetet për ushqime.
 
-> **Demonstrim · Vetëm për Windows 10 dhe 11, 64-bit.** Pamjet tregojnë një version lokal me të dhëna shembull. Versionet e publikuara mund të ndryshojnë. Ruaj veçmas një kopje të të dhënave të rëndësishme.
+> **Demonstrim · Vetëm për Windows 10 dhe 11, 64-bit.** Pamjet tregojnë ndërfaqen e ardhshme të Fernwick me të dhëna shembull. Versionet e mëparshme mund të mbajnë ende emrin BudgetBoss. Ruaj veçmas një kopje të të dhënave të rëndësishme.
 
 [English](README.md) · [Ndryshimet dhe shkarkimet për Windows](https://github.com/travisyoboy-lab/Fernwick/releases) · [Siguria](SECURITY.md)
 
