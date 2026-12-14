@@ -2,7 +2,7 @@
 
 # Fernwick
 
-<p align="center"><a href="https://github.com/travisyoboy-lab/Fernwick/releases/download/v4.1.0/Fernwick-Setup-4.1.0.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-download-dark.png"><img src="assets/readme/button-download-light.png" width="390" alt="Shkarko për Windows"></picture></a> <a href="#discord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-code-dark.png"><img src="assets/readme/button-code-light.png" width="390" alt="Merr kodin e demonstrimit"></picture></a></p>
+<p align="center"><a href="https://github.com/travisyoboy-lab/Fernwick/releases/download/v4.1.1/Fernwick-Setup-4.1.1.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-download-dark.png"><img src="assets/readme/button-download-light.png" width="390" alt="Shkarko për Windows"></picture></a> <a href="#discord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-code-dark.png"><img src="assets/readme/button-code-light.png" width="390" alt="Merr kodin e demonstrimit"></picture></a></p>
 
 **Buxhet me zarfe për Windows, me shoqërues dhe punë pa internet**
 
@@ -74,7 +74,7 @@ Nuk shesim më licenca individuale. Free, Plus dhe Pro tregojnë si mund të duk
 
 ## Para se të fillosh
 
-**Cilin skedar të hap?** Hap `Fernwick-Setup-4.1.0.exe` për Windows 64-bit. Skedarët e tjerë shërbejnë për përditësimet automatike dhe verifikimin. Instaluesi është pa nënshkrim digjital. Krahaso vlerën SHA-256 me atë te `SHA256SUMS.txt` para instalimit.
+**Cilin skedar të hap?** Hap `Fernwick-Setup-4.1.1.exe` për Windows 64-bit. Skedarët e tjerë shërbejnë për përditësimet automatike dhe verifikimin. Instaluesi është pa nënshkrim digjital. Krahaso vlerën SHA-256 me atë te `SHA256SUMS.txt` para instalimit.
 
 **Mund ta përdor pa zë?** Te cilësimet e zërit mund të çaktivizosh veçmas muzikën dhe tingujt e ambientit. Modaliteti i heshtur i shoqëruesit ndal këshillat.
 
