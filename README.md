@@ -8,7 +8,7 @@ Payday arrives. Put money into Rent, Groceries and a weekend away. Record a shop
 
 > **Demo · Windows 10 and 11, 64-bit only.** Screens show a local preview with sample data. Published releases may differ. Keep a separate backup of anything important.
 
-[Shqip](README.sq.md) · [Changelog and Windows downloads](https://github.com/travisyoboy-lab/BudgetBoss/releases) · [Security](SECURITY.md)
+[Shqip](README.sq.md) · [Changelog and Windows downloads](https://github.com/travisyoboy-lab/Fernwick/releases) · [Security](SECURITY.md)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/screen-planner-dark.webp"><img src="assets/readme/screen-planner-light.webp" width="880" alt="Today with the Daybook room and daily spending summary"></picture>
 
@@ -22,7 +22,7 @@ Ask **`zmqvx`** on Discord for a demo access code. Never post your code, balance
 
 Choose the Windows installer listed for your release. Code checks and update checks need internet access. Everyday budgeting works offline. Budgets stay on this computer.
 
-<a href="https://github.com/travisyoboy-lab/BudgetBoss/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-download-dark.png"><img src="assets/readme/button-download-light.png" width="210" alt="Windows releases"></picture></a> <a href="#discord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-code-dark.png"><img src="assets/readme/button-code-light.png" width="190" alt="Get a demo code"></picture></a>
+<a href="https://github.com/travisyoboy-lab/Fernwick/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-download-dark.png"><img src="assets/readme/button-download-light.png" width="210" alt="Windows releases"></picture></a> <a href="#discord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-code-dark.png"><img src="assets/readme/button-code-light.png" width="190" alt="Get a demo code"></picture></a>
 
 ## Plan the month
 

@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in BudgetBoss does not work as expected.
+description: Something in Fernwick does not work as expected.
 labels: [bug]
 body:
   - type: textarea
@@ -18,5 +18,5 @@ body:
   - type: input
     id: version
     attributes:
-      label: BudgetBoss version
+      label: Fernwick version
       placeholder: e.g. 3.1.2

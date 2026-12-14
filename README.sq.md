@@ -8,7 +8,7 @@ Sot more rrogën. Ndaji paratë për qiranë, ushqimet dhe një fundjavë larg s
 
 > **Demonstrim · Vetëm për Windows 10 dhe 11, 64-bit.** Pamjet tregojnë një version lokal me të dhëna shembull. Versionet e publikuara mund të ndryshojnë. Ruaj veçmas një kopje të të dhënave të rëndësishme.
 
-[English](README.md) · [Ndryshimet dhe shkarkimet për Windows](https://github.com/travisyoboy-lab/BudgetBoss/releases) · [Siguria](SECURITY.md)
+[English](README.md) · [Ndryshimet dhe shkarkimet për Windows](https://github.com/travisyoboy-lab/Fernwick/releases) · [Siguria](SECURITY.md)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/screen-planner-dark.webp"><img src="assets/readme/screen-planner-light.webp" width="880" alt="Faqja Sot me dhomën Daybook dhe përmbledhjen ditore"></picture>
 
@@ -22,7 +22,7 @@ Kërkoji **`zmqvx`** në Discord një kod për demonstrimin. Mos posto kodin, gj
 
 Zgjidh instaluesin për Windows të versionit që dëshiron. Verifikimi i kodit dhe kontrolli për përditësime kërkojnë internet. Buxheti i përditshëm funksionon pa internet. Të dhënat e buxhetit ruhen në këtë kompjuter.
 
-<a href="https://github.com/travisyoboy-lab/BudgetBoss/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-download-dark.png"><img src="assets/readme/button-download-light.png" width="210" alt="Versionet për Windows"></picture></a> <a href="#discord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-code-dark.png"><img src="assets/readme/button-code-light.png" width="190" alt="Merr kodin e demonstrimit"></picture></a>
+<a href="https://github.com/travisyoboy-lab/Fernwick/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-download-dark.png"><img src="assets/readme/button-download-light.png" width="210" alt="Versionet për Windows"></picture></a> <a href="#discord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-code-dark.png"><img src="assets/readme/button-code-light.png" width="190" alt="Merr kodin e demonstrimit"></picture></a>
 
 ## Planifiko muajin
 
