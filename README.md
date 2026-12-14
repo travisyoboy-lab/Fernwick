@@ -68,10 +68,10 @@ Ember joins personal budgets, Biscuit keeps the household company and Sterling h
 
 ## Subscriptions are coming later
 
-Free, Plus and Pro are a design preview. The demo keeps features unlocked. Choosing a plan does not start a subscription or charge you. Prices are undecided.
+We no longer sell standalone licenses. Free, Plus and Pro are a design preview. The demo keeps features unlocked. Choosing a plan does not start a subscription or charge you. Prices are undecided.
 
 ## Discord
 
 Demo access and questions · **`zmqvx`**. Send security reports privately.
 
-[License](LICENSE) · [Image credits](assets/readme/ASSETS-LICENSES.md)
+[Demo access and terms of use](LICENSE) · [Image credits](assets/readme/ASSETS-LICENSES.md)

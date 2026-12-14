@@ -68,10 +68,10 @@ Ember të shoqëron në buxhetin personal, Biscuit në familje dhe Sterling në 
 
 ## Abonimet do të vijnë më vonë
 
-Free, Plus dhe Pro tregojnë si mund të duken planet. Të gjitha funksionet mbeten të hapura në demonstrim. Zgjedhja e një plani nuk nis abonim dhe nuk të kushton asgjë. Çmimet ende nuk janë vendosur.
+Nuk shesim më licenca individuale. Free, Plus dhe Pro tregojnë si mund të duken planet. Të gjitha funksionet mbeten të hapura në demonstrim. Zgjedhja e një plani nuk nis abonim dhe nuk të kushton asgjë. Çmimet ende nuk janë vendosur.
 
 ## Discord
 
 Kodi i demonstrimit dhe pyetjet · **`zmqvx`**. Raporto problemet e sigurisë privatisht.
 
-[Licenca](LICENSE) · [Burimet e pamjeve](assets/readme/ASSETS-LICENSES.md)
+[Hyrja në demo dhe kushtet e përdorimit](LICENSE) · [Burimet e pamjeve](assets/readme/ASSETS-LICENSES.md)
