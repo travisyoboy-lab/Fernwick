@@ -1,12 +1,14 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.png"><img src="assets/readme/hero-light.png" width="600" alt="Fernwick"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.png"><img src="assets/readme/hero-light.png" width="880" alt="Fernwick"></picture></p>
 
 # Fernwick
 
+<p align="center"><a href="https://github.com/travisyoboy-lab/Fernwick/releases/download/v4.1.0/Fernwick-Install-4.1.0.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-download-dark.png"><img src="assets/readme/button-download-light.png" width="390" alt="Download for Windows"></picture></a> <a href="#discord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-code-dark.png"><img src="assets/readme/button-code-light.png" width="390" alt="Get a demo code"></picture></a></p>
+
 **Windows-first, offline envelope budgeting with companions**
 
-Payday arrives. Put money into Rent, Groceries and a weekend away. Record a shop purchase and see how much remains in Groceries before your next trip.
+On payday, set money aside for rent, groceries and a weekend away. Put $84 in Groceries, spend $7 at the bakery and you have **$77 left for groceries**. Check that number before your next shop.
 
-> **Demo · Windows 10 and 11, 64-bit only.** Screens show the upcoming Fernwick interface with sample data. Keep a separate backup of anything important.
+> **Demo · Windows 10 and 11, 64-bit only.** All screenshots use sample data. Keep a separate backup of anything important.
 
 [Shqip](README.sq.md) · [Changelog and Windows downloads](https://github.com/travisyoboy-lab/Fernwick/releases) · [Security](SECURITY.md)
 
@@ -22,24 +24,24 @@ Ask **`zmqvx`** on Discord for a demo access code. Never post your code, balance
 
 Choose the Windows installer listed for your release. Code checks and update checks need internet access. Everyday budgeting works offline. Budgets stay on this computer.
 
-<a href="https://github.com/travisyoboy-lab/Fernwick/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-download-dark.png"><img src="assets/readme/button-download-light.png" width="210" alt="Windows releases"></picture></a> <a href="#discord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/button-code-dark.png"><img src="assets/readme/button-code-light.png" width="190" alt="Get a demo code"></picture></a>
-
 ## Plan the month
 
 Give the money you have a job. Compare planned amounts, spending and what remains as you work down the categories.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/screen-budget-dark.webp"><img src="assets/readme/screen-budget-light.webp" width="880" alt="Budget with amounts assigned to each category"></picture>
 
-<details>
-<summary>See the month summary, reports and lock screen</summary>
+| When you want to… | Open | What to look for |
+| --- | --- | --- |
+| Start the day | Today | A daily overview in your budget’s own room |
+| Divide a paycheck | Budget | Planned, spent and left for each envelope |
+| Check a purchase | Transactions | Date, payee, category and amount in one row |
+| Look back at the month | Reports | How your spending breaks down across categories |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/screen-overview-dark.webp"><img src="assets/readme/screen-overview-light.webp" width="880" alt="Month summary"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/screen-reports-dark.webp"><img src="assets/readme/screen-reports-light.webp" width="880" alt="Spending reports"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/screen-lock-dark.webp"><img src="assets/readme/screen-lock-light.webp" width="880" alt="Locked profile without balances"></picture>
-
-</details>
 
 ## Choose a world
 
@@ -69,6 +71,14 @@ Ember joins personal budgets, Biscuit keeps the household company and Sterling h
 ## Subscriptions are coming later
 
 We no longer sell standalone licenses. Free, Plus and Pro are a design preview. The demo keeps features unlocked. Choosing a plan does not start a subscription or charge you. Prices are undecided.
+
+## Before you start
+
+**Which file do I open?** Choose `Fernwick-Install` for 64-bit Windows. `Fernwick-Setup` is the fallback. You only need one. Both are unsigned. Compare the file’s SHA-256 with the entry in `SHA256SUMS.txt` before you run it.
+
+**Can I work in silence?** Switch music and ambience off separately in Sound settings. Set your companion to Quiet to stop tips.
+
+**What if I change computers?** Save a separate backup before moving to another device. A demo access code cannot restore a local budget.
 
 ## Discord
 
